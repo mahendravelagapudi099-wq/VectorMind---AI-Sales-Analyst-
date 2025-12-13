@@ -63,7 +63,7 @@ A sample sales dataset is included in the repository for testing and demonstrati
 1. **Clone the repository**
 
     ```bash
-    git clone https://github.com/yourusername/VectorMind.git
+    git clone https://github.com/mahendravelagapudi099-wq/VectorMind---AI-Sales-Analyst-.git
     cd VectorMind
     ```
 
