@@ -1,7 +1,5 @@
 # .gitignore for VectorMind
 assets/*.mp4
-.env
-.venv/
 
 
 # Python
